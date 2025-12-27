@@ -1,0 +1,7 @@
+echo "Running pre-commit hook ..."
+
+bun lint
+bun format:check
+bun type-check
+
+echo "Pre-commit hook finished successfully. ✅"
